@@ -2409,5 +2409,19 @@ macOS 27: Magic Cut passt seine Python-Umgebung vor jeder Transkription automati
                 sparkle:edSignature="OGEhg09T2oQbI6oOiHT5r1dbkhz1OO/OU4YoOS79qkjato4OiV3yKjEMHiijsOim/rk2uHoBErfaYynKdtPUCQ==" length="6254959"
                 type="application/octet-stream"/>
         </item>
+            <item>
+            <title>Version 2.11.7</title>
+            <pubDate>Mon, 07 Dec 2026 22:41:27 +0000</pubDate>
+            <sparkle:version>202612072340</sparkle:version>
+            <sparkle:shortVersionString>2.11.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+Einrichtung: Die Medien-Werkzeuge (ffmpeg) kommen jetzt aus den Magic-Cut-Releases statt von www.osxexperts.net. Die alte Seite ist nicht mehr erreichbar, die Einrichtung blieb dadurch bei 2 % stehen. Die Datei wird zusätzlich per Prüfsumme kontrolliert.
+            ]]></description>
+            <enclosure
+                url="https://github.com/WELTENBERG/MagicCut-Releases/releases/download/v2.11.7/Magic-Cut-2.11.7.dmg"
+                sparkle:edSignature="y7opSKVDcjQnxaUhIfBZURoCaLxpSMbIfWW32ypJvuQCwvv/kXc6mWPUPVBMq5PzO2XK5J4PvcjdFCdPPR+/AA==" length="6257965"
+                type="application/octet-stream"/>
+        </item>
     </channel>
 </rss>
